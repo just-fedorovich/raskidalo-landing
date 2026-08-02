@@ -1,0 +1,1 @@
+"raskidalo.org" | Out-File -FilePath CNAME -Encoding ascii -NoNewline

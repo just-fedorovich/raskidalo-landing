@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>раскидало точка org</title>
+<meta name="description" content="Скоро здесь будет сервис, который показывает, кого куда занесло из твоих знакомых.">
+<meta property="og:title" content="раскидало точка org">
+<meta property="og:description" content="Скоро здесь будет сервис, который показывает, кого куда занесло из твоих знакомых.">
+<meta property="og:image" content="https://raskidalo.org/hero.png">
+<meta property="og:url" content="https://raskidalo.org/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:,">
+<style>
+  :root { --bg:#0f1115; --fg:#f2f3f5; --muted:#9aa2ad; --accent:#2ea6ff; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+    background:var(--bg); color:var(--fg); padding:32px;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;
+  }
+  main { max-width:640px; text-align:center; }
+  img.hero { width:100%; max-width:420px; height:auto; margin:0 auto 32px; display:block; }
+  h1 { font-size:clamp(28px,5vw,44px); margin:0 0 16px; letter-spacing:-0.02em; }
+  p.lead { font-size:clamp(17px,2.5vw,20px); margin:0 0 16px; }
+  p.body { font-size:16px; color:var(--muted); margin:0 0 32px; }
+  .cols { display:flex; gap:36px; justify-content:center; text-align:left; margin:0 0 28px; }
+  .col { flex:1 1 240px; max-width:290px; }
+  p.col-title { font-size:15px; font-weight:600; margin:0 0 8px; }
+  .col ul { margin:0; padding-left:20px; color:var(--muted); font-size:15px; }
+  .col li { margin:0 0 6px; }
+  p.tail { font-size:16px; margin:0 0 32px; }
+  @media (max-width:560px) {
+    .cols { flex-direction:column; gap:20px; align-items:center; }
+    .col { max-width:320px; width:100%; }
+  }
+  a.btn {
+    display:inline-block; padding:14px 28px; border-radius:999px;
+    background:var(--accent); color:#fff; text-decoration:none; font-weight:600; font-size:17px;
+  }
+  a.btn:hover { filter:brightness(1.1); }
+  p.fine { font-size:13px; color:var(--muted); margin:14px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <img class="hero" src="hero.png" alt="">
+
+  <h1>раскидало точка org</h1>
+
+  <p class="lead">Скоро здесь будет сервис, который показывает, кого куда занесло из твоих знакомых.</p>
+
+  <div class="cols">
+    <div class="col">
+      <p class="col-title">Не:</p>
+      <ul>
+        <li>трекер</li>
+        <li>карта в реальном времени</li>
+        <li>«покажи, где ты был вчера»</li>
+      </ul>
+    </div>
+    <div class="col">
+      <p class="col-title">Только:</p>
+      <ul>
+        <li>страна и город</li>
+        <li>между теми, кто друг другу это разрешил</li>
+        <li>пока ты сам не передумал</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="tail">Сайт находится в стадии «скоро». Бот — в стадии «уже».</p>
+
+  <a class="btn" href="https://t.me/RaskidaloBot">Raskidalo Bot в Telegram</a>
+  <p class="fine">v1.0 beta. Работает лучше, чем выглядит.</p>
+</main>
+</body>
+</html>
