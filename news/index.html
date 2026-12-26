@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raskidalo: что нового</title>
+<meta name="description" content="Что нового в боте Raskidalo. Без «исправлены мелкие ошибки», только то, что можно потрогать.">
+<meta property="og:title" content="Что нового в Raskidalo">
+<meta property="og:description" content="Без «исправлены мелкие ошибки». Только то, что можно потрогать.">
+<meta property="og:image" content="https://raskidalo.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://raskidalo.org/news/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E4261C">
+<link rel="canonical" href="https://raskidalo.org/news/">
+<link rel="icon" href="../icon.svg?v=2" type="image/svg+xml">
+<link rel="preload" href="../fonts/unbounded-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="news.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pin" viewBox="0 0 60 120">
+    <path d="M30 46 L30 118" stroke="var(--needle,#1B1614)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="30" cy="30" r="29" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<header class="band hero">
+  <nav>
+    <a class="logo" href="../">Raskidalo</a>
+    <a class="navlink" href="https://t.me/RaskidaloBot">Открыть бота</a>
+  </nav>
+  <div class="wrap">
+    <div class="pitch">
+      <h1>Что нового</h1>
+      <p class="lead">Без «исправлены мелкие ошибки» и «улучшена стабильность». Только то, что можно потрогать, и прямо здесь тоже.</p>
+      <p class="fine">Имена и города на странице для примера. А даты настоящие: да, шесть обновлений за один день.</p>
+    </div>
+    <!-- Одна булавка на выпуск. Новый выпуск: новая булавка здесь и новая секция сверху. -->
+    <ul class="stage board" aria-label="Выпуски">
+      <li style="--x:22;--y:44;--r:-12deg;--s:92px;--c:#FFC72C"><a href="#menu"><svg aria-hidden="true"><use href="#pin"/></svg><b>Меню<i>похудело</i></b></a></li>
+      <li style="--x:53;--y:29;--r:9deg;--s:60px;--c:#FFF6EC"><a href="#map"><svg aria-hidden="true"><use href="#pin"/></svg><b>Карта<i>своих</i></b></a></li>
+      <li style="--x:84;--y:47;--r:16deg;--s:80px;--c:#FFA9CC"><a href="#roll"><svg aria-hidden="true"><use href="#pin"/></svg><b>Перекличка<i>в чате</i></b></a></li>
+      <li style="--x:49;--y:75;--r:-7deg;--s:70px;--c:#8FD3FF"><a href="#trip"><svg aria-hidden="true"><use href="#pin"/></svg><b>Билет<i>к своим</i></b></a></li>
+      <li style="--x:81;--y:87;--r:-14deg;--s:60px;--c:#FFC72C"><a href="#ping"><svg aria-hidden="true"><use href="#pin"/></svg><b>Весточки<i>по делу</i></b></a></li>
+      <li style="--x:18;--y:87;--r:12deg;--s:68px;--c:#FFA9CC"><a href="#link"><svg aria-hidden="true"><use href="#pin"/></svg><b>Ссылка<i>для своих</i></b></a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="band rel" id="menu" style="background:var(--yellow)">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="when"><time datetime="2026-12-26">26 декабря</time></p>
+      <h2>Меню село на диету</h2>
+      <p>Было одиннадцать кнопок, и две из них с одинаковым значком. Вы пожаловались, мы посмотрели и согласились. Осталось шесть, остальное разложено внутри.</p>
+      <p>Новичков теперь встречают булавки с лицами. Они покажут, куда нажимать.</p>
+      <p class="how"><b>Где смотреть:</b> напиши боту <code>/menu</code></p>
+    </div>
+    <div>
+      <div class="seg" id="diet" role="group" aria-label="Меню до и после">
+        <button type="button" aria-pressed="false">Было</button>
+        <button type="button" aria-pressed="true">Стало</button>
+      </div>
+      <div class="kb" id="kb" aria-live="polite">
+        <span class="full">🗺 Карта своих</span>
+        <span>👥 Друзья</span><span>📨 Позвать друга</span>
+        <span>✈️ Еду в город</span><span>📍 Мой город</span>
+        <span class="full">⚙️ Настройки</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band rel flip" id="map" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="when"><time datetime="2026-12-26">26 декабря</time></p>
+      <h2>Карта, где воткнуты все свои</h2>
+      <p>Один друг, одна булавка. Открываешь и сразу видишь, у кого зимой плюс двадцать.</p>
+      <p>Булавка показывает город, а не дом. Моря красные, потому что мы так видим.</p>
+      <p class="how"><b>Где нажать:</b> «🗺 Карта своих» в меню</p>
+    </div>
+    <div class="phone"><img src="map.webp" width="720" height="1440" loading="lazy" alt="Карта в боте: красное море, бумажная суша и чёрные булавки друзей в Стамбуле, Нови-Саде, Лимассоле, Тбилиси и Алматы"></div>
+  </div>
+</section>
+
+<section class="band rel" id="roll" style="background:var(--pink)">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="when"><time datetime="2026-12-26">26 декабря</time></p>
+      <h2>Перекличка: кто из чата где?</h2>
+      <p>Добавь бота в общий чат. Он напишет туда одно сообщение и замолчит. Кто нажал «Я тут», увидит остальных и сможет добавить их в друзья.</p>
+      <p>Переписку бот не читает. Города в чате не показывает.</p>
+      <p>А ещё друзей можно выбрать прямо из списка Telegram.</p>
+      <p class="how"><b>Где нажать:</b> «📨 Позвать друга», потом «✋ Кто из чата»</p>
+    </div>
+    <div class="chat">
+      <div class="note"><p>Нас всех раскидало. Кто из нас сейчас где?</p><p>Нажми «Я тут», и я покажу, кто из этого чата уже отметился.</p><button class="act" id="here" type="button">✋ Я тут</button></div>
+      <div aria-live="polite" id="roll-answer"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band rel flip" id="trip" style="background:var(--sky)">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="when"><time datetime="2026-12-26">26 декабря</time></p>
+      <h2>Билет к своим</h2>
+      <p>Напиши «лечу в Тбилиси 3–7 января». Бот скажет, кто из своих уже там, кто едет туда же и кто живёт рядом.</p>
+      <p>К ответу прилагается билет. На рейс с ним не пустят, зато в общем чате он работает отлично.</p>
+      <p class="how"><b>Как попробовать:</b> просто напиши боту, куда и когда едешь</p>
+    </div>
+    <div>
+      <div class="ticket" id="ticket">
+        <div class="main">
+          <p class="tl"><strong>Raskidalo</strong><span>билет к своим</span></p>
+          <p><span>откуда</span><em>Хайфа</em></p>
+          <p class="to"><span>куда</span><em>Тбилиси</em></p>
+          <p class="country">Грузия</p>
+        </div>
+        <div class="stub">
+          <p><span>когда</span><em class="dates">03.01 – 07.01</em></p>
+          <p class="days"><span>дней</span><em>5</em></p>
+          <p><span>ради своих</span><em>1 315 км</em></p>
+        </div>
+      </div>
+      <p class="tear"><button class="ghost" id="tear" type="button" aria-pressed="false">Оторвать корешок</button></p>
+    </div>
+  </div>
+</section>
+
+<section class="band rel" id="ping" style="background:var(--yellow)">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="when"><time datetime="2026-12-26">26 декабря</time></p>
+      <h2>Бот научился писать первым</h2>
+      <p>Друг приехал в твой город? Скажет. Давно не обновлял свой? Спросит. Раз в месяц, без фанатизма.</p>
+      <p>Отвечать можно одной кнопкой. Надоело, выключи в настройках, он не обидится.</p>
+      <p class="how"><b>Где нажать:</b> «⚙️ Настройки»</p>
+    </div>
+    <div class="chat">
+      <div class="note"><p>🎉 Катя теперь в одном городе с тобой: Хайфа, Израиль.</p><p>Самое время увидеться.</p></div>
+      <div class="note" aria-live="polite" id="check"><p>📍 Ты всё ещё здесь: Хайфа, Израиль?</p><p>Одно нажатие — и твой город снова свежий.</p><button class="act" id="still" type="button">✅ Да, я здесь</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="band rel flip" id="link" style="background:var(--pink)">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="when"><time datetime="2026-12-26">26 декабря</time></p>
+      <h2>Своих можно позвать ссылкой</h2>
+      <p>Раньше друга надо было искать по нику и надеяться, что он уже в боте. Теперь кидаешь личную ссылку: друг жмёт Start, ты подтверждаешь. Всё, вы друг у друга на карте.</p>
+      <p class="how"><b>Где нажать:</b> «📨 Позвать друга», потом «📨 Отправить ссылку»</p>
+    </div>
+    <div class="chat">
+      <p class="me">Нас всех раскидало, и я уже не помню, кто где. Raskidalo помнит: показывает, в каком городе сейчас свои. Жми ссылку, потом Start — и ты в списке.</p>
+      <p class="them">ого, а я думал, ты в Берлине</p>
+      <p class="me">я тоже так думал</p>
+    </div>
+  </div>
+</section>
+
+<section class="band rel first" style="background:var(--paper)">
+  <div class="wide">
+    <p class="when"><time datetime="2026-08">Лето 2026</time></p>
+    <h2>С чего всё началось</h2>
+    <p>Бот умел три вещи: запомнить твой город, подружить тебя со своими и показать, кто где. Ещё умел прятать тебя в невидимку и удалять всё по команде <code>/deleteme</code>. Это умеет и сейчас.</p>
+  </div>
+</section>
+
+<section class="band start">
+  <div class="wide pitch">
+    <h2>Потрогал тут? Теперь в боте</h2>
+    <p>Не хватает чего-то? <a href="https://t.me/fedorovich">Напиши автору</a>. Про меню написали, и видишь, что вышло.</p>
+    <p class="cta"><a class="btn" href="https://t.me/RaskidaloBot">Открыть Raskidalo</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wide">
+    <p class="logo">Raskidalo</p>
+    <ul>
+      <li><a href="../">Сайт</a></li>
+      <li><a href="https://t.me/RaskidaloBot">Бот</a></li>
+      <li><a href="https://t.me/fedorovich">Написать автору</a></li>
+      <li><a href="https://just-fedorovich.github.io/raskidalo/privacy">Приватность</a></li>
+    </ul>
+    <p class="fine">Мелкие ошибки мы тоже исправили.</p>
+  </div>
+</footer>
+
+<script src="news.js"></script>
+</body>
+</html>

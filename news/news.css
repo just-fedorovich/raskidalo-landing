@@ -1,0 +1,50 @@
+/* Страница «Что нового». Общие стили лежат в ../style.css */
+html{scroll-behavior:smooth}
+.board a{color:inherit;text-decoration:none}
+.board svg{transition:transform .25s cubic-bezier(.3,1.35,.5,1)}
+.board a:hover svg{transform:rotate(0) scale(1.12)}
+.board a:hover b{background:var(--ink);color:var(--paper)}
+.board a:hover i{color:#CDBFB4}
+.board a:focus-visible{outline:none}
+.board a:focus-visible b{outline:3px solid var(--paper);outline-offset:3px}
+
+.when{font:500 15px/1.3 var(--head)}
+.how{padding-top:18px;border-top:2px solid var(--ink)}
+.rel .seg button:hover{background:#FFE08A}
+.rel .seg button[aria-pressed=true]:hover{background:var(--ink)}
+
+.kb{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-content:start;margin-top:20px;min-height:408px}
+.kb span{display:grid;place-items:center;min-height:52px;padding:8px 10px;border-radius:14px;background:#fff;font-weight:600;line-height:1.25;text-align:center;animation:pop .3s backwards}
+.kb .full{grid-column:1/-1}
+@keyframes pop{from{opacity:0;transform:scale(.92)}}
+
+.phone{justify-self:center;width:min(100%,330px);padding:10px;border-radius:44px;background:var(--ink)}
+.phone img{display:block;width:100%;height:auto;border-radius:34px}
+
+.note{display:block}
+.act{display:block;width:100%;min-height:48px;margin-top:18px;padding:11px;border:0;border-radius:12px;background:var(--red);color:#fff;font-weight:600}
+.act:hover{background:#C41A12}
+.reply{animation:pop .3s backwards}
+.chat>#roll-answer:empty{display:none}
+.reply p{white-space:pre-line}
+.reply small{display:block;margin:0 0 8px 4px;font-size:14px}
+.them{justify-self:start;padding:12px 18px;border-radius:20px 20px 20px 4px;background:#fff}
+.me,.them{max-width:30em}
+
+.ticket .dates{font-size:clamp(10px,2.75cqw,17px)}
+.ticket .stub{transform-origin:0 100%;transition:transform .6s cubic-bezier(.3,1.35,.5,1)}
+.torn .stub{transform:translate(3%,5%) rotate(9deg)}
+.tear{margin-top:28px;text-align:center}
+.rel .ghost{border-color:var(--ink)}
+.rel .ghost:hover{background:var(--ink);color:var(--paper)}
+
+.first p:not(.when){max-width:40em;margin-top:20px}
+.first h2{margin-top:20px}
+
+@media(min-width:900px){
+  .flip .pitch{order:2}
+}
+@media(max-width:480px){
+  .ticket .dates{white-space:normal;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
