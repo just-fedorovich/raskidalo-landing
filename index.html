@@ -3,77 +3,196 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>raskidalo</title>
-<meta name="description" content="Скоро здесь будет сервис, который показывает, кого куда занесло из твоих знакомых">
-<meta property="og:title" content="raskidalo">
-<meta property="og:description" content="Скоро здесь будет сервис, который показывает, кого куда занесло из твоих знакомых.">
-<meta property="og:image" content="https://raskidalo.org/hero.png">
+<title>Raskidalo: кто где из своих</title>
+<meta name="claude:search" content="Лендинг Telegram-бота Raskidalo, который показывает, в каких городах сейчас друзья и с кем пересечься в поездке. Яркая страница с раскиданными булавками, которые можно собрать в одном городе, примером переписки с ботом и билетом поездки.">
+<meta name="description" content="Бот в Telegram, который знает, в каком городе сейчас твои друзья и с кем пересечься в поездке. Только страна и город, только взаимным друзьям.">
+<meta property="og:title" content="Всех раскидало. Кто теперь где?">
+<meta property="og:description" content="Бот в Telegram, который знает, в каком городе сейчас твои друзья и с кем пересечься в поездке.">
+<meta property="og:image" content="https://raskidalo.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="https://raskidalo.org/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:,">
-<style>
-  :root { --bg:#0f1115; --fg:#f2f3f5; --muted:#9aa2ad; --accent:#2ea6ff; }
-  * { box-sizing:border-box; }
-  body {
-    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
-    background:var(--bg); color:var(--fg); padding:32px;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    line-height:1.55;
-  }
-  main { max-width:640px; text-align:center; }
-  img.hero { width:100%; max-width:420px; height:auto; margin:0 auto 32px; display:block; }
-  h1 { font-size:clamp(28px,5vw,44px); margin:0 0 16px; letter-spacing:-0.02em; }
-  p.lead { font-size:clamp(17px,2.5vw,20px); margin:0 0 16px; }
-  p.body { font-size:16px; color:var(--muted); margin:0 0 32px; }
-  .cols { display:flex; gap:36px; justify-content:center; text-align:left; margin:0 0 28px; }
-  .col { flex:1 1 240px; max-width:290px; }
-  p.col-title { font-size:15px; font-weight:600; margin:0 0 8px; }
-  .col ul { margin:0; padding-left:20px; color:var(--muted); font-size:15px; }
-  .col li { margin:0 0 6px; }
-  p.tail { font-size:16px; margin:0 0 32px; }
-  @media (max-width:560px) {
-    .cols { flex-direction:column; gap:20px; align-items:center; }
-    .col { max-width:320px; width:100%; }
-  }
-  a.btn {
-    display:inline-block; padding:14px 28px; border-radius:999px;
-    background:var(--accent); color:#fff; text-decoration:none; font-weight:600; font-size:17px;
-  }
-  a.btn:hover { filter:brightness(1.1); }
-  p.fine { font-size:13px; color:var(--muted); margin:14px 0 0; }
-</style>
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E4261C">
+<link rel="canonical" href="https://raskidalo.org/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/unbounded-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <img class="hero" src="hero.png" alt="">
 
-  <h1>raskidalo точка org</h1>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pin" viewBox="0 0 60 120">
+    <path d="M30 46 L30 118" stroke="var(--needle,#1B1614)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="30" cy="30" r="29" fill="currentColor"/>
+    <path d="M14 27 A17 17 0 0 1 27 13" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+</svg>
 
-  <p class="lead">Скоро здесь будет сервис, который показывает, кого куда занесло из твоих знакомых.</p>
-
-  <div class="cols">
-    <div class="col">
-      <p class="col-title">Не:</p>
-      <ul>
-        <li>трекер</li>
-        <li>карта в реальном времени</li>
-        <li>«покажи, где ты был вчера»</li>
-      </ul>
+<header class="band hero">
+  <nav>
+    <a class="logo" href="#top">Raskidalo</a>
+    <a class="navlink" href="https://t.me/RaskidaloBot">Открыть бота</a>
+  </nav>
+  <div class="wrap" id="top">
+    <div class="pitch">
+      <h1>Всех раскидало. <span class="nb">Кто теперь</span> где?</h1>
+      <p class="lead">Raskidalo помнит за тебя. Это бот в Telegram: он показывает, в каком городе сейчас твои друзья, и подсказывает, с кем пересечься в поездке.</p>
+      <p class="cta"><a class="btn" href="https://t.me/RaskidaloBot">Найти своих</a></p>
+      <p class="fine">Бесплатно. Без приложений, паролей и почты.</p>
     </div>
-    <div class="col">
-      <p class="col-title">Только:</p>
-      <ul>
-        <li>страна и город</li>
-        <li>между теми, кто друг другу это разрешил</li>
-        <li>пока ты сам не передумал</li>
-      </ul>
+    <div class="scene">
+      <div class="stage" id="stage">
+        <p class="sign" id="sign" aria-hidden="true">Тбилиси<span>3–7 января</span></p>
+        <ul>
+          <li style="--x:17;--y:33;--gx:16;--gy:48;--r:-14deg;--s:74px;--c:#FFC72C"><svg><use href="#pin"/></svg><b>Катя<i>Стамбул</i></b></li>
+          <li style="--x:49;--y:25;--gx:38;--gy:36;--r:9deg;--s:52px;--c:#FFF6EC"><svg><use href="#pin"/></svg><b>Игорь<i>Нови-Сад</i></b></li>
+          <li style="--x:78;--y:40;--gx:62;--gy:36;--r:16deg;--s:88px;--c:#FFA9CC"><svg><use href="#pin"/></svg><b>Марина<i>Ереван</i></b></li>
+          <li style="--x:41;--y:58;--gx:84;--gy:48;--r:-7deg;--s:62px;--c:#8FD3FF"><svg><use href="#pin"/></svg><b>Лёша<i>Тбилиси</i></b></li>
+          <li style="--x:82;--y:77;--gx:70;--gy:69;--r:-18deg;--s:58px;--c:#FFC72C"><svg><use href="#pin"/></svg><b>Тимур<i>Алматы</i></b></li>
+          <li style="--x:15;--y:87;--gx:30;--gy:69;--r:12deg;--s:66px;--c:#FFF6EC"><svg><use href="#pin"/></svg><b>Даша<i>Лимассол</i></b></li>
+          <li class="you" style="--x:60;--y:91;--gx:50;--gy:70;--r:4deg;--s:80px;--c:#1B1614"><svg><use href="#pin"/></svg><b>Ты<i>Хайфа</i></b></li>
+        </ul>
+      </div>
+      <div class="under">
+        <button class="ghost" id="gather" type="button" aria-pressed="false">Собрать всех</button>
+        <p class="fine">Имена и города здесь и ниже для примера.</p>
+      </div>
     </div>
   </div>
+</header>
 
-  <p class="tail">Сайт находится в стадии «скоро». Бот — в стадии MVP.</p>
+<main>
+<section class="band trip">
+  <div class="wrap">
+    <div class="pitch">
+      <h2>Едешь <span class="nb">куда-то?</span> Напиши как другу</h2>
+      <p>Одной фразой: куда и когда. Бот ответит, кто из своих уже там, кто едет туда же и кто живёт рядом.</p>
+      <p>И выдаст билет. Перешли его в общий чат, и свои найдутся сами. Имён друзей на билете нет.</p>
+      <div class="try" id="try">
+        <p>Попробуй:</p>
+        <button type="button" aria-pressed="true">лечу в Тбилиси 3–7 января</button>
+        <button type="button" aria-pressed="false">в Стамбул 14–16 февраля</button>
+        <button type="button" aria-pressed="false">еду в Белград 20 февраля – 1 марта</button>
+      </div>
+    </div>
+    <div class="chat" aria-live="polite">
+      <p class="me" id="ask">лечу в Тбилиси 3–7 января</p>
+      <div class="bot">
+        <div class="ticket">
+          <div class="main">
+            <p class="tl"><strong>Raskidalo</strong><span>билет к своим</span></p>
+            <p><span>откуда</span><em>Хайфа</em></p>
+            <p class="to"><span>куда</span><em id="city">Тбилиси</em></p>
+            <p class="country" id="country">Грузия</p>
+          </div>
+          <div class="stub">
+            <p><span>когда</span><em id="when">03.01 – 07.01</em></p>
+            <p class="days"><span>дней</span><em id="days">5</em></p>
+            <p><span>ради своих</span><em id="km">1 315 км</em></p>
+          </div>
+        </div>
+        <p class="answer" id="answer">✈️ Тбилиси, Грузия, 3–7 января
 
-  <a class="btn" href="https://t.me/RaskidaloBot">Raskidalo в Telegram</a>
-  <p class="fine">v1.0 alpha. Работает лучше, чем выглядит.</p>
+🎯 Едут туда же, вы совпадаете:
+• Марина — 5–9 января
+
+🏙 Уже там:
+• Лёша — ⏱ обновлено 2 дн назад
+
+Через пару минут скажу попутчикам, что вы совпали.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band news">
+  <div class="wide">
+    <h2>Дальше он пишет сам, и только по делу</h2>
+    <div class="notes">
+      <article>
+        <h3>Друг приехал в твой город</h3>
+        <div class="note"><p>🎉 Катя теперь в одном городе с тобой: Хайфа, Израиль.</p><p>Самое время увидеться.</p><span>👋 Написать: Катя</span></div>
+      </article>
+      <article>
+        <h3>Вы едете в одно место</h3>
+        <div class="note"><p>🎯 Вы пересечётесь! Марина тоже едет: Тбилиси, Грузия.</p><p>Вместе вы там 5–7 января.</p><span>👋 Давай увидимся</span></div>
+      </article>
+      <article>
+        <h3>Почти месяц тишины</h3>
+        <div class="note"><p>📍 Ты всё ещё здесь: Хайфа, Израиль?</p><p>Одно нажатие — и твой город снова свежий.</p><span>✅ Да, я здесь</span></div>
+      </article>
+    </div>
+    <p class="after">Вести о приехавших друзьях и вопрос про город выключаются в настройках.</p>
+  </div>
+</section>
+
+<section class="band priv">
+  <div class="wrap">
+    <div class="pitch">
+      <h2>Видно город. Не видно, где ты в нём</h2>
+      <p>Тебя видят только взаимные друзья, и только то, что ты разрешил. Передумал — переключил.</p>
+      <div class="seg" id="seg" role="group" aria-label="Что видят друзья">
+        <button type="button" aria-pressed="true">Страна и город</button>
+        <button type="button" aria-pressed="false">Только страна</button>
+        <button type="button" aria-pressed="false">Невидимка</button>
+      </div>
+      <div class="seen" aria-live="polite">
+        <svg aria-hidden="true"><use href="#pin"/></svg>
+        <p><span>Друзья видят</span><strong id="seen">Хайфа, Израиль</strong></p>
+      </div>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>Бот знает</h3>
+        <ul>
+          <li>страну и город, которые ты назвал сам</li>
+          <li>поездки, о которых ты написал</li>
+          <li>кто твои друзья в боте</li>
+        </ul>
+      </div>
+      <div class="no">
+        <h3>Бот не знает</h3>
+        <ul>
+          <li>улицу и дом</li>
+          <li>номер телефона и контакты</li>
+          <li>что ты пишешь в других чатах</li>
+        </ul>
+      </div>
+      <p>Где ты был вчера, он никому не покажет. Команда <code>/deleteme</code> удаляет твой город, поездки, друзей и настройки. <a href="https://just-fedorovich.github.io/raskidalo/privacy">Подробно о данных</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band start">
+  <div class="wide">
+    <h2>В одиночку тут пусто. Зови своих</h2>
+    <ol>
+      <li><h3>Открой бота</h3><p>Нажми Start. Регистрации нет, хватит Telegram.</p></li>
+      <li><h3>Назови город</h3><p>Просто напиши, где ты сейчас.</p></li>
+      <li><h3>Кинь ссылку своим</h3><p>Друг нажмёт Start, ты подтвердишь. И вы видите города друг друга.</p></li>
+    </ol>
+    <p class="cta"><a class="btn" href="https://t.me/RaskidaloBot">Открыть Raskidalo</a></p>
+  </div>
+</section>
 </main>
+
+<footer class="band">
+  <div class="wide">
+    <p class="logo">Raskidalo</p>
+    <ul>
+      <li><a href="https://t.me/RaskidaloBot">Бот</a></li>
+      <li><a href="https://t.me/fedorovich">Написать автору</a></li>
+      <li><a href="https://just-fedorovich.github.io/raskidalo/privacy">Приватность</a></li>
+      <li><a href="https://just-fedorovich.github.io/raskidalo/terms">Условия</a></li>
+      <li><a href="https://github.com/just-fedorovich/raskidalo">Код</a></li>
+    </ul>
+    <p class="fine">Теперь выглядит почти так же, как работает.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
