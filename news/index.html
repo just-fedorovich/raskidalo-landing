@@ -43,18 +43,60 @@
     </div>
     <!-- Одна булавка на выпуск. Новый выпуск: новая булавка здесь и новая секция сверху. -->
     <ul class="stage board" aria-label="Выпуски">
-      <li style="--x:47;--y:55;--r:-9deg;--s:62px;--c:#8FD3FF"><a href="#shortcut"><svg aria-hidden="true"><use href="#pin"/></svg><b>Ярлык<i>на экран</i></b></a></li>
-      <li style="--x:22;--y:44;--r:-12deg;--s:92px;--c:#FFC72C"><a href="#menu"><svg aria-hidden="true"><use href="#pin"/></svg><b>Меню<i>похудело</i></b></a></li>
-      <li style="--x:53;--y:25;--r:9deg;--s:54px;--c:#FFA9CC"><a href="#map"><svg aria-hidden="true"><use href="#pin"/></svg><b>Карта<i>своих</i></b></a></li>
-      <li style="--x:84;--y:47;--r:16deg;--s:80px;--c:#FFF6EC"><a href="#roll"><svg aria-hidden="true"><use href="#pin"/></svg><b>Перекличка<i>в чате</i></b></a></li>
-      <li style="--x:51;--y:87;--r:7deg;--s:62px;--c:#FFF6EC"><a href="#trip"><svg aria-hidden="true"><use href="#pin"/></svg><b>Билет<i>к своим</i></b></a></li>
-      <li style="--x:81;--y:87;--r:-14deg;--s:60px;--c:#FFC72C"><a href="#ping"><svg aria-hidden="true"><use href="#pin"/></svg><b>Весточки<i>по делу</i></b></a></li>
-      <li style="--x:18;--y:87;--r:12deg;--s:68px;--c:#FFA9CC"><a href="#link"><svg aria-hidden="true"><use href="#pin"/></svg><b>Ссылка<i>для своих</i></b></a></li>
+      <li style="--x:20;--y:26;--r:-9deg;--s:58px;--c:#FFC72C"><a href="#hide"><svg aria-hidden="true"><use href="#pin"/></svg><b>Невидимка<i>на время</i></b></a></li>
+      <li style="--x:52;--y:24;--r:8deg;--s:54px;--c:#FFF6EC"><a href="#towns"><svg aria-hidden="true"><use href="#pin"/></svg><b>Руза<i>нашлась</i></b></a></li>
+      <li style="--x:84;--y:27;--r:12deg;--s:56px;--c:#8FD3FF"><a href="#shortcut"><svg aria-hidden="true"><use href="#pin"/></svg><b>Ярлык<i>на экран</i></b></a></li>
+      <li style="--x:18;--y:57;--r:-12deg;--s:60px;--c:#FFC72C"><a href="#menu"><svg aria-hidden="true"><use href="#pin"/></svg><b>Меню<i>похудело</i></b></a></li>
+      <li style="--x:50;--y:55;--r:9deg;--s:54px;--c:#FFA9CC"><a href="#map"><svg aria-hidden="true"><use href="#pin"/></svg><b>Карта<i>своих</i></b></a></li>
+      <li style="--x:82;--y:58;--r:14deg;--s:58px;--c:#FFF6EC"><a href="#roll"><svg aria-hidden="true"><use href="#pin"/></svg><b>Перекличка<i>в чате</i></b></a></li>
+      <li style="--x:51;--y:87;--r:7deg;--s:56px;--c:#FFF6EC"><a href="#trip"><svg aria-hidden="true"><use href="#pin"/></svg><b>Билет<i>к своим</i></b></a></li>
+      <li style="--x:82;--y:89;--r:-12deg;--s:54px;--c:#FFC72C"><a href="#ping"><svg aria-hidden="true"><use href="#pin"/></svg><b>Весточки<i>по делу</i></b></a></li>
+      <li style="--x:18;--y:88;--r:12deg;--s:58px;--c:#FFA9CC"><a href="#link"><svg aria-hidden="true"><use href="#pin"/></svg><b>Ссылка<i>для своих</i></b></a></li>
     </ul>
   </div>
 </header>
 
 <main>
+<section class="band rel flip" id="hide" style="background:var(--pink)">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="when"><time datetime="2026-12-27">27 декабря</time></p>
+      <h2>Пропасть можно на денёк</h2>
+      <p>Раньше невидимка включалась насовсем, и о ней легко было забыть. Теперь у неё есть срок: день или неделя. Потом она выключится сама.</p>
+      <p>Часа за три бот предупредит. Рано показываться? Продли одной кнопкой.</p>
+      <p class="how"><b>Где нажать:</b> «⚙️ Настройки», потом «🕶 Невидимка»</p>
+    </div>
+    <div>
+      <div class="seg" id="term" role="group" aria-label="На сколько спрятаться">
+        <button type="button" aria-pressed="true">🌙 На день</button>
+        <button type="button" aria-pressed="false">🗓 На неделю</button>
+        <button type="button" aria-pressed="false">Пока не выключу</button>
+      </div>
+      <div class="chat below"><div class="note" aria-live="polite"><p id="term-answer">🕶 Друзья не видят, где ты. Завтра днём бот предупредит, и булавка вернётся на карту.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band rel" id="towns" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="when"><time datetime="2026-12-27">27 декабря</time></p>
+      <h2>Кунцево оказалось Москвой</h2>
+      <p>Бот принимал районы за отдельные города и на западе Москвы предлагал Кунцево вместо столицы. Больше так не делает. Кто успел стать жителем Кунцева, тому он сам всё исправил и написал.</p>
+      <p>А ещё бот выучил города от 5 000 жителей. Раньше он не знал даже Рузу.</p>
+      <p class="how"><b>Где нажать:</b> «📍 Мой город»</p>
+    </div>
+    <div>
+      <div class="seg" id="town" role="group" aria-label="Что написать боту">
+        <button type="button" aria-pressed="true">Кунцево</button>
+        <button type="button" aria-pressed="false">Руза</button>
+        <button type="button" aria-pressed="false">Питер</button>
+      </div>
+      <div class="chat below"><div class="note"><p>Вот что я нашёл, выбери свой город:</p><span id="town-answer" aria-live="polite">Москва, Россия</span></div></div>
+    </div>
+  </div>
+</section>
+
 <section class="band rel flip" id="shortcut" style="background:var(--sky)">
   <div class="wrap">
     <div class="pitch">
