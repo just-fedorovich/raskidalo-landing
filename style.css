@@ -6,7 +6,7 @@
 :root{
   color-scheme:light;
   --red:#E4261C;--ink:#1B1614;--paper:#FFF6EC;--yellow:#FFC72C;--pink:#FFA9CC;--sky:#8FD3FF;
-  --muted:#75685F;
+  --muted:#6B5F57;
   --head:Unbounded,"Arial Black",Arial,sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
@@ -37,7 +37,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hero{background:var(--red);color:var(--paper);padding-top:20px;padding-bottom:clamp(40px,5vw,64px)}
 nav{max-width:1240px;margin:0 auto clamp(28px,4vw,52px);display:flex;justify-content:space-between;align-items:center}
 .logo{font-weight:800;font-size:20px;text-decoration:none}
-nav a{padding-block:10px}
+nav a{padding-block:10px;white-space:nowrap}
 .navlink{font-weight:600}
 .links{display:flex;gap:clamp(14px,2.5vw,32px)}
 .lead{font-size:clamp(17px,1.5vw,20px)}
@@ -149,7 +149,7 @@ footer .fine{color:#CDBFB4}
   .stage svg{width:calc(var(--s)*.65);height:calc(var(--s)*1.3);left:calc(var(--s)*-.325)}
 }
 @media(max-width:480px){
-  .links{font-size:15px}
+  .links .bot-link{display:none} /* в одну строку не помещается, а кнопка стоит ниже */
   .stage b{font-size:15px;padding:5px 9px 6px}
   .ticket{padding:10px;grid-template-columns:2fr 1fr}
   .ticket #when{white-space:normal;font-size:12px}
